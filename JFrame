@@ -1,0 +1,20 @@
+import javax.swing.*;
+import java.awt.event.*;
+
+public class OlaMundoGUI {
+    public static void main(String[] args) {
+        JFrame frame = new JFrame("Olá Mundo GUI");
+        JButton button = new JButton("Clique aqui");
+
+        button.addActionListener(new ActionListener() {
+            public void actionPerformed(ActionEvent e) {
+                JOptionPane.showMessageDialog(frame, "Olá, Mundo!");
+            }
+        });
+
+        frame.add(button);
+        frame.setSize(300, 200);
+        frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+        frame.setVisible(true);
+    }
+}
